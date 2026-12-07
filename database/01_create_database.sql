@@ -1,0 +1,3 @@
+CREATE DATABASE IF NOT EXISTS sales_db;
+
+USE sales_db;

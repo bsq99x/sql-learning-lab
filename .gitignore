@@ -1,0 +1,15 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Local database files
+*.sqlitedb
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code local settings
+.vscode/
